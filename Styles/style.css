@@ -11,3 +11,11 @@
 body {
     font-family: 'Montserrat';
 }
+
+header {
+    background-color:  #303030;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    height: 55px;
+}
