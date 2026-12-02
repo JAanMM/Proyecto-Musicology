@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
-
  
 * {
     margin: 0;
@@ -18,4 +17,39 @@ header {
     display: flex;
     justify-content: space-between;
     height: 55px;
+}
+
+#lupa {
+    height: 15px;
+    width: auto;
+}
+
+#logo {
+    height: 30px;
+    width: auto;
+}
+
+.hero {
+    background-image: url(../imagenes/background.png);
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+}
+
+.hero-content {
+        max-width: 500px;
+}
+
+#boton1 {
+    background-color: #ff6309;
+    display: inline-block;
+    color: aliceblue;
+}
+
+#nose {
+    color: azure;
 }
